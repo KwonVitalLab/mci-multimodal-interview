@@ -1,0 +1,44 @@
+# Local files intentionally excluded from version control
+/ignore/
+/FEATURE_EXTRACTION_CHECKLIST.md
+/legacy_README.md
+/MODELLING_CHECKLIST.md
+
+# Private I-CONECT data and generated absolute-path inventories
+/I-CONECT Intervention Data/
+/full_df.csv
+/switch_frames/
+/video_lists/
+/audio_lists/
+/text_lists/
+
+# Generated feature-extraction data
+/all_face_detect/
+/cropped_videos/
+/facial_features/
+/rppg/
+/audio_features/
+/text_features/
+
+# Generated figures and cluster logs
+/plots/
+log_*.out
+log_*.err
+slurm-*.out
+
+# Jupyter notebook checkpoints
+**/.ipynb_checkpoints/
+
+# Python bytecode caches
+**/__pycache__/
+
+# Model/training checkpoint files and directories
+**/checkpoint/
+**/checkpoints/
+**/checkpoint-*/
+*.ckpt
+*.checkpoint
+
+# Generated modelling artifacts
+/models/experiment_outputs/
+/models/HMM/
